@@ -1,0 +1,20 @@
+menu "Huawei USB Modbus bridge"
+
+config INVERTER_WIFI_SSID
+    string "Inverter Wi-Fi SSID"
+    default ""
+
+config INVERTER_WIFI_PASSWORD
+    string "Inverter Wi-Fi password"
+    default ""
+
+config INVERTER_IP
+    string "Inverter IP on its Wi-Fi"
+    default "192.168.200.1"
+
+config INVERTER_PORT
+    int "Inverter TCP port"
+    range 1 65535
+    default 6607
+
+endmenu
