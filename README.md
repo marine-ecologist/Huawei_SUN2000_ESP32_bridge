@@ -1,8 +1,6 @@
 # Huawei_SUN2000_ESP32_bridge
 
-Read a Huawei SUN2000 solar inverter in Home Assistant with an ESP32-S3 Feather plugged into a Raspberry Pi over USB. The Feather joins the inverter's built-in Wi-Fi hotspot, and the Pi sees the Feather as a USB Ethernet adapter. A USB data cable carries power and data.
-
-This setup needs no Ethernet run to the inverter, Huawei Smart Dongle for the bridge, or second Wi-Fi adapter on the Pi. The Pi can use its usual home-network connection. Run the script, plug the ESP32 into the Pi, start reading solar data.
+Read a Huawei SUN2000 solar inverter in Home Assistant with an ESP32-S3 Feather plugged into a Raspberry Pi over USB. The Feather joins the inverter's built-in Wi-Fi hotspot, and the Pi sees the Feather as a USB Ethernet adapter. A USB data cable carries power and data. This setup needs no Ethernet run to the inverter, Huawei Smart Dongle for the bridge, or second Wi-Fi adapter on the Pi. The Pi can use its usual home-network connection. Run the script, plug the ESP32 into the Pi, start reading solar data.
 
 ```text
 Home Assistant on Raspberry Pi  ── USB-C (CDC-NCM) ── ESP32-S3 Feather  ── Wi-Fi ── SUN2000 inverter
