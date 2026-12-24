@@ -1,3 +1,3 @@
-cmake_minimum_required(VERSION 3.16)
-include($ENV{IDF_PATH}/tools/cmake/project.cmake)
-project(feather_usb_modbus)
+idf_component_register(SRCS "bridge.c" "relay.c"
+    INCLUDE_DIRS "."
+    PRIV_REQUIRES esp_event esp_netif esp_timer esp_wifi nvs_flash lwip)
